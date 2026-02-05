@@ -1,0 +1,2 @@
+[console_scripts]
+iflow-mcp_breez-breez-mcp = src.main:run

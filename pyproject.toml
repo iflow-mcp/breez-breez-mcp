@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "breez-mcp"
+name = "iflow-mcp_breez-breez-mcp"
 version = "0.1.0"
 description = "Breez MCP Server - FastMCP implementation for Lightning wallet functionality"
 readme = "README.md"
@@ -38,7 +38,7 @@ Repository = "https://github.com/breez/breez-mcp"
 Documentation = "https://github.com/breez/breez-mcp#readme"
 
 [project.scripts]
-breez-mcp = "src.main:main"
+iflow-mcp_breez-breez-mcp = "src.main:run"
 
 [tool.setuptools.packages.find]
 where = ["."]
